@@ -28,3 +28,7 @@ Replay verified the 25,000 policy steps, including candidate actions, observatio
 - [Fixed versus adaptive score differences by seed](fixed-vs-adaptive.csv)
 - [Mean learning curves every 25 steps](fixed-vs-adaptive-curves.csv), [fixed-schedule curves by seed](per-seed-held-out-curves.csv), and [fixed-schedule plot by seed](five-seed-curves.png)
 - [Fixed phase transitions](phase-transitions.csv) and [baseline and early-action audit](baseline-and-prefix-audit.md)
+
+## Matched one-slot follow-up
+
+The [verified five-seed one-slot comparison](one-slot/README.md) matched all pre-transition Qwen choices and checked whether the seed 42 tradeoff repeated.
